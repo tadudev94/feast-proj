@@ -1,0 +1,20 @@
+project: feast_project
+
+# Registry offline dùng file local
+registry: /tmp/feast/registry.db
+
+provider: local
+entity_key_serialization_version: 3
+
+# Offline store lưu file local
+offline_store:
+  type: file
+
+# Online store là SQLite local
+online_store:
+  type: sqlite
+  path: /tmp/feast/online.db
+
+# Không cần auth
+auth:
+  type: no_auth
